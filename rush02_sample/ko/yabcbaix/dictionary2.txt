@@ -1,0 +1,7 @@
+0   : Hello world
+1  : Apple
+2 : Lemon
+3     : Red Lion Dragon
+4   :  A A    A A B BB    B C
+5    : AB cC DE     A      A              EEE
+6         : 42 4  AAD DD A

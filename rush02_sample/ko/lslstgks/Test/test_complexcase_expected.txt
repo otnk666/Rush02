@@ -1,0 +1,24 @@
+-10
+Error
+10.5
+Error
+hey
+Error
+0001
+Error
+000
+Error
+99
+ninety nine 
+300
+three hundred 
+3000
+three thousand 
+30000
+thirty thousand 
+300000
+three hundred thousand 
+123456789012345678901234567890123456789
+one hundred twenty three undecillion four hundred fifty six decillion seven hundred eighty nine nonillion twelve octillion three hundred forty five septillion six hundred seventy eight sextillion nine hundred one quintillion two hundred thirty four quadrillion five hundred sixty seven trillion eight hundred ninety billion one hundred twenty three million four hundred fifty six thousand seven hundred eighty nine 
+1234567890123456789012345678901234567890
+Dict Error
